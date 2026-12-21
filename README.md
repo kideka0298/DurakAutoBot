@@ -1,2 +1,0 @@
-# DurakAutoBot
-Android Durak AutoBot
